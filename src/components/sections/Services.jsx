@@ -15,10 +15,10 @@ const ServiceCard = ({ title, description, image, index }) => (
 
         <div className="absolute bottom-0 left-0 w-full p-8 z-20 translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
             <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-primary font-outfit text-5xl font-bold opacity-30 group-hover:opacity-100 transition-opacity duration-300">
+                <span className="text-primary font-poppins text-5xl font-bold opacity-30 group-hover:opacity-100 transition-opacity duration-300">
                     0{index + 1}
                 </span>
-                <h3 className="text-3xl font-outfit font-bold text-white uppercase leading-none group-hover:text-primary transition-colors">
+                <h3 className="text-3xl font-poppins font-bold text-white uppercase leading-none group-hover:text-primary transition-colors">
                     {title}
                 </h3>
             </div>
@@ -83,7 +83,7 @@ const Services = () => {
         <SectionWrapper id="classes" className="bg-dark">
             <div className="text-center mb-16">
                 <span className="text-primary font-bold tracking-widest uppercase mb-4 block">Our Facilities</span>
-                <h2 className="text-4xl md:text-6xl font-outfit font-black text-white uppercase leading-none">
+                <h2 className="text-4xl md:text-6xl font-poppins font-black text-white uppercase leading-none">
                     World Class <span className="text-stroke-primary text-transparent">Standards</span>
                 </h2>
             </div>

@@ -16,7 +16,7 @@ const About = () => {
                 <section className="py-20 bg-dark px-4">
                     <div className="max-w-4xl mx-auto text-center">
                         <span className="text-primary font-bold tracking-widest uppercase mb-4 block">Our Philosophy</span>
-                        <h2 className="text-3xl md:text-4xl font-outfit font-bold text-white uppercase mb-8">
+                        <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white uppercase mb-8">
                             Forged in <span className="text-primary">Passion</span>
                         </h2>
                         <p className="text-gray-300 text-lg leading-relaxed mb-8">
@@ -30,7 +30,7 @@ const About = () => {
                                 <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?q=80&w=2069&auto=format&fit=crop" alt="GajananAjith" className="w-full h-full object-cover" />
                             </div>
                             <div className="text-left">
-                                <h4 className="text-white font-outfit font-bold uppercase">GajananAjith</h4>
+                                <h4 className="text-white font-poppins font-bold uppercase">GajananAjith</h4>
                                 <p className="text-primary text-sm uppercase tracking-wider">Owner & Head Coach</p>
                             </div>
                         </div>
@@ -42,7 +42,7 @@ const About = () => {
                     <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
                         <div>
                             <span className="text-primary font-bold tracking-widest uppercase mb-4 block">Our Culture</span>
-                            <h2 className="text-3xl md:text-5xl font-outfit font-bold text-white uppercase mb-6">
+                            <h2 className="text-3xl md:text-5xl font-poppins font-bold text-white uppercase mb-6">
                                 The MFP <span className="text-stroke-primary text-transparent">Code</span>
                             </h2>
                             <p className="text-gray-400 mb-8">

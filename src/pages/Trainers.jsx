@@ -17,7 +17,7 @@ const Trainers = () => {
                     <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
                         <div className="w-full md:w-1/2">
                             <span className="text-primary font-bold tracking-widest uppercase mb-4 block">The Advantage</span>
-                            <h2 className="text-3xl md:text-5xl font-outfit font-bold text-white uppercase mb-6">
+                            <h2 className="text-3xl md:text-5xl font-poppins font-bold text-white uppercase mb-6">
                                 Why Choose a <span className="text-stroke-primary text-transparent">Coach?</span>
                             </h2>
                             <p className="text-gray-300 text-lg mb-8 leading-relaxed font-light">

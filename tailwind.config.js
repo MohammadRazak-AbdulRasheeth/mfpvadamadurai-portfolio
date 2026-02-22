@@ -14,7 +14,7 @@ export default {
         "accent-red": "#ff0033", // Kept for alerts if needed, renamed from neon-red
       },
       fontFamily: {
-        outfit: ["Outfit", "sans-serif"],
+        poppins: ["Poppins", "sans-serif"],
         inter: ["Inter", "sans-serif"],
       },
       backgroundImage: {

@@ -34,7 +34,7 @@ const Gallery = () => {
             <div className="mb-12 flex justify-between items-end">
                 <div>
                     <span className="text-primary font-bold tracking-widest uppercase mb-2 block">Gallery</span>
-                    <h2 className="text-4xl md:text-5xl font-outfit font-bold text-white uppercase">
+                    <h2 className="text-4xl md:text-5xl font-poppins font-bold text-white uppercase">
                         Inside The <span className="text-primary">Arena</span>
                     </h2>
                 </div>

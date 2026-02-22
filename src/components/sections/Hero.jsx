@@ -43,7 +43,7 @@ const Hero = () => {
                     </p>
                 </motion.div>
 
-                <h1 className="text-5xl md:text-7xl lg:text-8xl font-outfit font-black text-white uppercase leading-[1.1] tracking-tight drop-shadow-2xl">
+                <h1 className="text-5xl md:text-7xl lg:text-8xl font-poppins font-black text-white uppercase leading-[1.1] tracking-tight drop-shadow-2xl">
                     <div className="overflow-hidden">
                         <TextReveal delay={0.2}>Inspiring</TextReveal>
                     </div>
@@ -83,7 +83,7 @@ const Hero = () => {
             <div className="absolute bottom-10 left-10 hidden md:block z-20">
                 <div className="flex flex-col gap-4">
                     {['Strength', 'Power', 'Legacy'].map((text, i) => (
-                        <span key={i} className="text-white/20 font-outfit font-black uppercase tracking-widest text-4xl">
+                        <span key={i} className="text-white/20 font-poppins font-black uppercase tracking-widest text-4xl">
                             {text}
                         </span>
                     ))}

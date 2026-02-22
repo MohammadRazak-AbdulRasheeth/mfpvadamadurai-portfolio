@@ -9,12 +9,12 @@ const Contact = () => {
                 {/* Contact Info & Hours */}
                 <div>
                     <span className="text-primary font-bold tracking-widest uppercase mb-2 block">Get In Touch</span>
-                    <h2 className="text-4xl md:text-5xl font-outfit font-black text-white uppercase mb-8">
+                    <h2 className="text-4xl md:text-5xl font-poppins font-black text-white uppercase mb-8">
                         Visit The <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-white">Hall of Pain</span>
                     </h2>
 
                     <div className="bg-dark-lighter border-l-4 border-primary p-6 mb-8">
-                        <h3 className="text-xl font-outfit text-white uppercase mb-4">Operating Hours</h3>
+                        <h3 className="text-xl font-poppins text-white uppercase mb-4">Operating Hours</h3>
                         <div className="space-y-2 text-gray-300">
                             <div className="flex justify-between border-b border-white/5 pb-2">
                                 <span>Morning</span>

@@ -80,7 +80,7 @@ const Navbar = () => {
                                     key={link.name}
                                     to={link.path}
                                     onClick={() => setIsOpen(false)}
-                                    className={`text-lg font-outfit font-bold hover:text-primary uppercase tracking-wider ${isActive(link.path) ? 'text-primary' : 'text-white'}`}
+                                    className={`text-lg font-poppins font-bold hover:text-primary uppercase tracking-wider ${isActive(link.path) ? 'text-primary' : 'text-white'}`}
                                 >
                                     {link.name}
                                 </Link>

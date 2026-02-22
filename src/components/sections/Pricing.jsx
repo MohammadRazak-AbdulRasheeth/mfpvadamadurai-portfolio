@@ -12,10 +12,10 @@ const RateCard = ({ title, content, footer }) => (
         <div className="pt-8 pb-4 text-center relative z-20">
             <div className="w-20 h-auto mx-auto mb-2">
                 {/* Placeholder for Logo - using text for now to match style */}
-                <h2 className="text-4xl font-outfit font-bold tracking-tighter leading-none">MFP</h2>
+                <h2 className="text-4xl font-poppins font-bold tracking-tighter leading-none">MFP</h2>
             </div>
             <p className="text-gray-300 text-sm tracking-widest uppercase mb-1">Vadamadurai</p>
-            <h3 className="text-[#FFD700] text-lg font-bold tracking-wider uppercase font-outfit">THE HALL OF PAIN</h3>
+            <h3 className="text-[#FFD700] text-lg font-bold tracking-wider uppercase font-poppins">THE HALL OF PAIN</h3>
         </div>
 
         {/* Content Body */}
@@ -44,7 +44,7 @@ const RateCard = ({ title, content, footer }) => (
 const PricingRow = ({ label, value, isHighlight = false }) => (
     <div className={`flex justify-between items-end border-b border-gray-800 pb-1 ${isHighlight ? 'text-[#FFD700]' : 'text-gray-200'}`}>
         <span className={`font-medium ${isHighlight ? 'text-lg font-bold' : 'text-base'}`}>{label}</span>
-        <span className={`font-outfit tracking-wide ${isHighlight ? 'text-xl font-bold' : 'text-lg'}`}>₹ {value}</span>
+        <span className={`font-poppins tracking-wide ${isHighlight ? 'text-xl font-bold' : 'text-lg'}`}>₹ {value}</span>
     </div>
 );
 
@@ -65,7 +65,7 @@ const Pricing = () => {
     return (
         <SectionWrapper id="membership" className="bg-[#050505]">
             <div className="text-center mb-16">
-                <h2 className="text-4xl md:text-5xl font-outfit font-black text-white uppercase">
+                <h2 className="text-4xl md:text-5xl font-poppins font-black text-white uppercase">
                     Official <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFD700] to-yellow-200">Rate Cards</span>
                 </h2>
             </div>
@@ -105,7 +105,7 @@ const Pricing = () => {
                                 <SectionHeader text="Transformation Package" />
                                 <div className="text-center py-2">
                                     <h4 className="text-2xl font-bold text-white mb-1">90 Days</h4>
-                                    <p className="text-3xl font-outfit text-[#FFD700] font-bold">₹ 9999</p>
+                                    <p className="text-3xl font-poppins text-[#FFD700] font-bold">₹ 9999</p>
                                 </div>
                             </div>
 
@@ -113,14 +113,14 @@ const Pricing = () => {
                                 <SectionHeader text="Transformation Package" />
                                 <div className="text-center py-2">
                                     <h4 className="text-2xl font-bold text-white mb-1">120 Days</h4>
-                                    <p className="text-3xl font-outfit text-[#FFD700] font-bold">₹ 11999</p>
+                                    <p className="text-3xl font-poppins text-[#FFD700] font-bold">₹ 11999</p>
                                 </div>
                             </div>
 
                             <div className="mt-8">
                                 <SectionHeader text="Contest Preparation" />
                                 <div className="text-center py-2">
-                                    <p className="text-3xl font-outfit text-[#FFD700] font-bold">₹ 11999</p>
+                                    <p className="text-3xl font-poppins text-[#FFD700] font-bold">₹ 11999</p>
                                 </div>
                             </div>
 
@@ -130,7 +130,7 @@ const Pricing = () => {
                                     <h4 className="text-lg font-bold text-white leading-tight mb-2">Weight Loss & Toning</h4>
                                     <div className="inline-block border border-[#FFD700] px-4 py-2 rounded">
                                         <span className="block text-sm text-gray-300">60 Days</span>
-                                        <span className="text-2xl font-outfit text-[#FFD700] font-bold">₹ 9999</span>
+                                        <span className="text-2xl font-poppins text-[#FFD700] font-bold">₹ 9999</span>
                                     </div>
                                 </div>
                             </div>

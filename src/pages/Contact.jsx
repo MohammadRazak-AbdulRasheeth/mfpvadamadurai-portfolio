@@ -17,7 +17,7 @@ const Contact = () => {
                     <div className="max-w-4xl mx-auto">
                         <div className="text-center mb-16">
                             <span className="text-primary font-bold tracking-widest uppercase mb-4 block">Help Center</span>
-                            <h2 className="text-3xl md:text-5xl font-outfit font-bold text-white uppercase">
+                            <h2 className="text-3xl md:text-5xl font-poppins font-bold text-white uppercase">
                                 Frequently Asked <span className="text-primary">Questions</span>
                             </h2>
                         </div>
@@ -30,7 +30,7 @@ const Contact = () => {
                                 { q: "What are your operating hours?", a: "We are open from 5:30 AM to 12:30 PM (Morning) and 4:00 PM to 10:00 PM (Evening), Monday through Saturday. Sunday is rest day." }
                             ].map((item, i) => (
                                 <div key={i} className="bg-dark p-6 border border-white/5 rounded-sm">
-                                    <h4 className="text-lg font-outfit font-bold text-white uppercase mb-2 text-primary">{item.q}</h4>
+                                    <h4 className="text-lg font-poppins font-bold text-white uppercase mb-2 text-primary">{item.q}</h4>
                                     <p className="text-gray-300 text-sm leading-relaxed font-light tracking-wide">{item.a}</p>
                                 </div>
                             ))}

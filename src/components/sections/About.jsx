@@ -5,7 +5,7 @@ import { Trophy, Users, Clock, Zap } from 'lucide-react';
 const StatCard = ({ icon: Icon, value, label }) => (
     <div className="flex flex-col items-center p-6 bg-dark-lighter border border-white/5 hover:border-primary/50 transition-colors duration-300 group">
         <Icon className="w-10 h-10 text-primary mb-4 group-hover:scale-110 transition-transform duration-300" />
-        <span className="text-4xl font-outfit font-bold text-white mb-2">{value}</span>
+        <span className="text-4xl font-poppins font-bold text-white mb-2">{value}</span>
         <span className="text-gray-400 uppercase text-sm tracking-wider">{label}</span>
     </div>
 );
@@ -25,7 +25,7 @@ const About = () => {
                 <div className="space-y-8">
                     <div>
                         <span className="text-primary font-bold tracking-widest uppercase">About Us</span>
-                        <h2 className="text-4xl md:text-5xl font-outfit font-black text-white mt-2 leading-tight">
+                        <h2 className="text-4xl md:text-5xl font-poppins font-black text-white mt-2 leading-tight">
                             MORE THAN JUST <br />
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">A GYM.</span>
                         </h2>

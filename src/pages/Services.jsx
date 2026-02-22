@@ -17,7 +17,7 @@ const Services = () => {
                     <div className="max-w-7xl mx-auto">
                         <div className="text-center mb-16">
                             <span className="text-primary font-bold tracking-widest uppercase mb-4 block">Knowledge Base</span>
-                            <h2 className="text-3xl md:text-5xl font-outfit font-bold text-white uppercase">
+                            <h2 className="text-3xl md:text-5xl font-poppins font-bold text-white uppercase">
                                 The Pillars of <span className="text-primary">Performance</span>
                             </h2>
                             <p className="text-gray-300 mt-4 max-w-2xl mx-auto font-light tracking-wide">
@@ -42,7 +42,7 @@ const Services = () => {
                                 }
                             ].map((item, i) => (
                                 <div key={i} className="bg-dark p-8 border border-white/5 hover:border-primary/50 transition-colors duration-300">
-                                    <h3 className="text-xl font-outfit font-bold text-white uppercase mb-4">{item.title}</h3>
+                                    <h3 className="text-xl font-poppins font-bold text-white uppercase mb-4">{item.title}</h3>
                                     <p className="text-gray-300 leading-relaxed text-sm font-light tracking-wide">{item.desc}</p>
                                 </div>
                             ))}

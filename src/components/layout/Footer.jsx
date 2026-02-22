@@ -18,7 +18,7 @@ const Footer = () => {
                         Functionality, Strength, and Passion combined.
                     </p>
                     <div className="mb-6">
-                        <span className="text-primary font-outfit text-sm tracking-widest uppercase">Owner</span>
+                        <span className="text-primary font-poppins text-sm tracking-widest uppercase">Owner</span>
                         <p className="text-white font-bold text-lg">GajananAjith</p>
                     </div>
                     <div className="flex gap-4">
@@ -33,7 +33,7 @@ const Footer = () => {
 
                 {/* Quick Links */}
                 <div>
-                    <h3 className="text-white font-outfit font-bold uppercase tracking-wider mb-6">Quick Links</h3>
+                    <h3 className="text-white font-poppins font-bold uppercase tracking-wider mb-6">Quick Links</h3>
                     <ul className="space-y-3">
                         <li><Link to="/about" className="text-gray-400 hover:text-primary transition-colors text-sm uppercase tracking-wide">About Us</Link></li>
                         <li><Link to="/services" className="text-gray-400 hover:text-primary transition-colors text-sm uppercase tracking-wide">Classes</Link></li>
@@ -45,7 +45,7 @@ const Footer = () => {
 
                 {/* Contact */}
                 <div>
-                    <h3 className="text-white font-outfit font-bold uppercase tracking-wider mb-6">Contact Us</h3>
+                    <h3 className="text-white font-poppins font-bold uppercase tracking-wider mb-6">Contact Us</h3>
                     <div className="space-y-4">
                         <div className="flex items-start gap-4 text-gray-400">
                             <MapPin className="text-primary shrink-0" size={20} />

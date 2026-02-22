@@ -17,7 +17,7 @@ const TrainerCard = ({ name, specialty, image }) => (
         <div className="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent opacity-90" />
 
         <div className="absolute bottom-0 left-0 w-full p-6 translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
-            <h3 className="text-2xl font-outfit font-bold text-white uppercase">{name}</h3>
+            <h3 className="text-2xl font-poppins font-bold text-white uppercase">{name}</h3>
             <p className="text-primary font-medium tracking-wide mb-4">{specialty}</p>
 
             <div className="flex gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100">
@@ -72,7 +72,7 @@ const Trainers = () => {
         <SectionWrapper id="trainers">
             <div className="mb-16 flex flex-col items-center text-center">
                 <span className="text-primary font-bold tracking-widest uppercase mb-2">Expert Coaching</span>
-                <h2 className="text-4xl md:text-5xl font-outfit font-black text-white uppercase">
+                <h2 className="text-4xl md:text-5xl font-poppins font-black text-white uppercase">
                     Train With <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-white">The Best</span>
                 </h2>
             </div>

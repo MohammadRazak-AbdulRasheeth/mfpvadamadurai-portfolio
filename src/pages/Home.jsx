@@ -21,7 +21,7 @@ const Home = () => {
             <div className="bg-primary py-12 overflow-hidden relative">
                 <div className="absolute inset-0 bg-black/10 pattern-grid-lg opacity-20" />
                 <div className="max-w-7xl mx-auto px-4 relative z-10 text-center">
-                    <h2 className="text-4xl md:text-6xl font-outfit font-black text-dark uppercase tracking-tight leading-[1.2] py-2">
+                    <h2 className="text-4xl md:text-6xl font-poppins font-black text-dark uppercase tracking-tight leading-[1.2] py-2">
                         "Nothing Changes if <span className="text-white text-stroke-dark">Nothing Changes</span>"
                     </h2>
                 </div>
@@ -35,7 +35,7 @@ const Home = () => {
                 <div className="max-w-7xl mx-auto px-4">
                     <div className="text-center mb-12">
                         <span className="text-primary font-bold tracking-widest uppercase mb-4 block">The Daily Grind</span>
-                        <h2 className="text-3xl md:text-4xl font-outfit font-bold text-white uppercase">
+                        <h2 className="text-3xl md:text-4xl font-poppins font-bold text-white uppercase">
                             Fuel Your <span className="text-stroke-primary text-transparent">Ambition</span>
                         </h2>
                     </div>
@@ -47,8 +47,8 @@ const Home = () => {
                             { title: "Rest & Recover", text: "Muscles grow while you sleep, not while you lift. Prioritize 7-8 hours of quality sleep to maximize your gains." }
                         ].map((tip, i) => (
                             <div key={i} className="bg-dark p-8 border-l-4 border-primary relative overflow-hidden group hover:bg-white/5 transition-colors">
-                                <span className="absolute -right-4 -bottom-4 text-9xl font-outfit font-black text-white/5 group-hover:text-white/10 transition-colors pointer-events-none">0{i + 1}</span>
-                                <h3 className="text-xl font-outfit font-bold text-white uppercase mb-4 relative z-10">{tip.title}</h3>
+                                <span className="absolute -right-4 -bottom-4 text-9xl font-poppins font-black text-white/5 group-hover:text-white/10 transition-colors pointer-events-none">0{i + 1}</span>
+                                <h3 className="text-xl font-poppins font-bold text-white uppercase mb-4 relative z-10">{tip.title}</h3>
                                 <p className="text-gray-300 text-sm leading-relaxed relative z-10 font-light tracking-wide">{tip.text}</p>
                             </div>
                         ))}
@@ -56,7 +56,7 @@ const Home = () => {
 
                     {/* SEO Content: Service Areas */}
                     <div className="bg-dark border border-white/5 p-8 rounded-sm">
-                        <h3 className="text-white font-outfit font-bold uppercase mb-4 text-lg">Proudly Serving Coimbatore</h3>
+                        <h3 className="text-white font-poppins font-bold uppercase mb-4 text-lg">Proudly Serving Coimbatore</h3>
                         <p className="text-gray-300 text-sm leading-relaxed font-light tracking-wide">
                             Looking for a <strong>gym near me</strong> in <strong>Vadamadurai</strong> or <strong>Thudiyalur</strong>?
                             MFP (My Fitness Passion) is the premier <strong>Unisex Gym</strong> destination in North Coimbatore.
