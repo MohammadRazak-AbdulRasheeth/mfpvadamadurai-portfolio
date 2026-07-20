@@ -10,6 +10,15 @@ const Gallery = () => {
         "/gallery2.jpg",
         "/gallery3.jpg",
         "/gallery4.jpg",
+        "/gallery5.jpeg",
+        "/gallery6.jpeg",
+        "/gallery7.jpeg",
+        "/gallery8.jpeg",
+        "/gallery9.jpeg",
+        "/gallery10.jpeg",
+        "/gallery11.jpeg",
+        "/gallery12.jpeg",
+
     ];
 
     const containerVariants = {

@@ -41,13 +41,18 @@ const Trainers = () => {
         },
         {
             name: "Abishek",
-            specialty: "Senior Trainer",
+            specialty: "Fitness Trainer",
             image: "/trainer2.jpg"
         },
         {
             name: "Vipin",
-            specialty: "Fitness Technician",
+            specialty: "Fitness Trainer",
             image: "/trainer3.jpg"
+        },
+        { 
+           name: "Monoj",
+            specialty: "Fitness Trainer",
+            image: "/trainer4.png"  
         }
     ];
 

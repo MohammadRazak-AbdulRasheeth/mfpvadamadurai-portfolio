@@ -44,19 +44,19 @@ const Services = () => {
             title: "Cardio Zone",
             description: "Elevate your endurance in our state-of-the-art cardio theater. Featuring advanced treadmills, ellipticals, and stationary bikes to keep your heart healthy and stamina peak.",
             // Modern treadmill array
-            image: "/service2.jpg"
+            image: "/service2.jpeg"
         },
         {
             title: "Personal Training",
             description: "Accelerate your results with 1-on-1 coaching. Our expert trainers provide personalized workout plans, nutritional guidance, and the motivation you need to surpass your limits.",
             // Trainer correcting form
-            image: "/service3.jpg"
+            image: "/service3.jpeg"
         },
         {
             title: "Functional Fitness",
             description: "Train for real-world movement. This dynamic zone features battle ropes, plyoboxes, and kettlebells to improve your agility, power, and overall athletic performance.",
             // Crossfit / Ropes style
-            image: "/service4.jpg"
+            image: "/service4.jpeg"
         }
     ];
 

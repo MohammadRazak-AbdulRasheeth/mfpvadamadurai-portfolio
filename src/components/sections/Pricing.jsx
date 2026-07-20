@@ -76,14 +76,13 @@ const Pricing = () => {
                 <RateCard
                     content={
                         <>
-                            <PricingRow label="Admission Fee" value="500" isHighlight={true} />
+                            {/* <PricingRow label="Admission Fee" value="500" isHighlight={true} /> */}
 
                             <div className="space-y-3 mt-4">
-                                <PricingRow label="For 1 Month" value="1999" />
-                                <PricingRow label="For 3 Months" value="4499" />
-                                <PricingRow label="For 6 Months" value="6999" />
-                                <PricingRow label="For 12 Months" value="10999" />
-                                <PricingRow label="For 2 Years" value="15999" />
+                                <PricingRow label="For 1 Month" value="2999" />
+                                <PricingRow label="For 3 Months" value="5999" />
+                                <PricingRow label="For 6 Months" value="8999" />
+                                <PricingRow label="For 12 Months" value="11999" />
                             </div>
 
                             <SectionHeader text="Timings" />
@@ -98,7 +97,7 @@ const Pricing = () => {
                 />
 
                 {/* 2. Transformation Rate Card */}
-                <RateCard
+                {/* <RateCard
                     content={
                         <>
                             <div className="mt-4">
@@ -136,7 +135,7 @@ const Pricing = () => {
                             </div>
                         </>
                     }
-                />
+                /> */}
 
             </div>
         </SectionWrapper>
